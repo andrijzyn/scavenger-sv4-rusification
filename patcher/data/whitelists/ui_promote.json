@@ -1,0 +1,8 @@
+{
+  "_comment": "Menu BUTTON labels the classifier conservatively marked UNKNOWN (couldn't prove renderer-reach within 3 hops) but which are obviously pure display text -> force-include. {offset: RU}. enc_cp1251, relocated on overflow.",
+  "1695620": "Новая игра",
+  "1674772": "Настройки",
+  "1668096": "Выход",
+  "1728273": "Начать игру",
+  "1755780": "Назад в меню"
+}

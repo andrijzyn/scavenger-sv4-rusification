@@ -1,0 +1,7 @@
+[game]
+path = "/home/andrii/Documents/steam/steamapps/common/Scavenger SV-4"
+[tools]
+upx = "/usr/bin/upx"
+[build]
+lang = "ru"
+out_dir = "out/package"

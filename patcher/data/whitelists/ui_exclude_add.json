@@ -1,0 +1,38 @@
+{
+ "_meta": {
+  "desc": "Adversarial-review EXCLUDE additions (remove from any safe set; keep English).",
+  "count": 5
+ },
+ "exclude": [
+  {
+   "off": 1663448,
+   "en": "Engines",
+   "class": "RESOURCE",
+   "reason": "class-3 OGRE: bare room token 'Engines'; display header 'Engineering Terminal' is separate+already SAFE; sits by room-code BriSciQuaCarStoAirSpa -> conservative exclude"
+  },
+  {
+   "off": 1669672,
+   "en": "Storage",
+   "class": "RESOURCE",
+   "reason": "class-3 OGRE: exact material name 'Storage' (ShipInterior.material) AND ship-module name-field in Engine3D setup fn sub_447595; 9 sibling module names already excluded -> exclude"
+  },
+  {
+   "off": 1684428,
+   "en": "Rover Garage",
+   "class": "RESOURCE",
+   "reason": "class-3/STRUCTURAL: ship-module name 'Rover Garage' name-field in Engine3D setup fn sub_447595, NO renderer reach (profile of excluded Helm/Bunk/Engineering) -> exclude"
+  },
+  {
+   "off": 1741544,
+   "en": "Closet",
+   "class": "RESOURCE",
+   "reason": "class-3 OGRE: bare room token 'Closet' among resource strings; all sibling room tokens non-display -> conservative exclude"
+  },
+  {
+   "off": 1758484,
+   "en": "Offline",
+   "class": "COMPARE",
+   "reason": "class-2 borderline: 'Offline' machine-state token adjacent to ' - statenttype '/' - exception ' logging region; possible string-compared state -> conservative exclude"
+  }
+ ]
+}
