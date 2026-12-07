@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Windows batch files break (labels, goto) with LF line endings
+*.cmd text eol=crlf
+# Game name lists: cp1251, mixed CRLF/LF exactly like the originals; keep them byte for byte
+locales/ru/names/** -text

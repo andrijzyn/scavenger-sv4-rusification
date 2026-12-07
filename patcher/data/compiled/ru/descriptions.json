@@ -21,7 +21,7 @@
 ],
 "412469": [
 "  Device is too large to be mounted in rover turret.",
-"  Устройство слишком велико для установки в турель ровера."
+"|Устройство слишком велико для установки в турель ровера."
 ],
 "412593": [
 "5 - Adequate",
@@ -49,11 +49,11 @@
 ],
 "412967": [
 "  This launcher is particularly compact and can be adapted to the rover turret.",
-"  Эта пусковая установка особенно компактна и может быть адаптирована для турели ровера."
+"|Эта пусковая установка особенно компактна и может быть адаптирована для турели ровера."
 ],
 "413047": [
 "  This device appears to behave irrationally.",
-"  Это устройство, по-видимому, ведёт себя иррационально."
+"|Это устройство, по-видимому, ведёт себя иррационально."
 ],
 "413093": [
 "Partial Cloak",
@@ -229,7 +229,7 @@
 ],
 "417556": [
 "  This device is remarkably efficient and consumes an unusually small amount of electrical power in operation.",
-"  Это устройство отличается высокой эффективностью и потребляет необычно малое количество электроэнергии при работе."
+"|Это устройство отличается высокой эффективностью и потребляет необычно малое количество электроэнергии при работе."
 ],
 "417667": [
 "Further research reveals this device responds to changes in atmospheric pressure with an output that can coherently be interpreted as an audio signal.  Preliminary conjecture:  Object is an audio sensor.  Additional research is necessary to determine operational parameters.",
@@ -241,7 +241,7 @@
 ],
 "417954": [
 "  The maximum discharge rate of this device is limited.",
-"  Максимальная скорость разряда устройства ограничена."
+"|Максимальная скорость разряда устройства ограничена."
 ],
 "418010": [
 "Conclusion:  This device appears to be a fusion reactor.  Storage vessels contain pressurized deuterium around a substantial quantity of lithium-6.  Research has identified an electrostatic confinement system for plasma compression.  Uncertainty exists because ship power is insufficient to initiate the reaction.  This device would require a large quantity of input power to begin operation, but may then generate a large quantity of output power.  Evidence of prior operation identified within the device suggests the release of output power is not explosive in nature.",
@@ -253,7 +253,7 @@
 ],
 "418614": [
 "  Despite this research progress, the sample remains difficult to analyze.",
-"  Несмотря на успехи исследования, образец трудно анализировать."
+"|Несмотря на успехи исследования, образец трудно анализировать."
 ],
 "419324": [
 "This device is a high energy laser, capable of delivering a high energy output in a very short duty cycle.  The beam will attenuate through atmosphere, resulting in reduced damage over distance.",
@@ -309,7 +309,7 @@
 ],
 "420578": [
 "  This device overrides rover turret control.",
-"  Перехватывает управление турелью ровера."
+"|Перехватывает управление турелью ровера."
 ],
 "420624": [
 "Machine Code",
@@ -381,7 +381,7 @@
 ],
 "422493": [
 "  This weapon contains antidetection stealth measures.",
-"  Это оружие оснащено средствами маскировки от обнаружения."
+"|Это оружие оснащено средствами маскировки от обнаружения."
 ],
 "422548": [
 "Telescopic Cam",
@@ -389,7 +389,7 @@
 ],
 "422563": [
 "  This device is particularly inaccurate.",
-"  Это устройство особенно неточно."
+"|Это устройство особенно неточно."
 ],
 "422605": [
 " (rank ",
@@ -457,7 +457,7 @@
 ],
 "424420": [
 "  This sample appears to be particularly complicated to study.",
-"  Этот образец, по-видимому, особенно сложен для изучения."
+"|Этот образец, по-видимому, особенно сложен для изучения."
 ],
 "424722": [
 "alien weapon launching systems",
@@ -557,7 +557,7 @@
 ],
 "428546": [
 "  This sample appears to be straightforward and well suited to analysis.",
-"  Этот образец выглядит простым и хорошо подходит для анализа."
+"|Этот образец выглядит простым и хорошо подходит для анализа."
 ],
 "428619": [
 "10 - Superb",
@@ -649,7 +649,7 @@
 ],
 "430082": [
 "  This particular device is remarkably power efficient.",
-"  Данное устройство отличается замечательной энергоэффективностью."
+"|Данное устройство отличается замечательной энергоэффективностью."
 ],
 "430138": [
 "Manipulators",
@@ -669,7 +669,7 @@
 ],
 "430724": [
 "  Operation of this weapon is highly conspicuous.",
-"  Применение этого оружия крайне заметно."
+"|Применение этого оружия крайне заметно."
 ],
 "430774": [
 "describes methods of encoding geographic coordinates and cartographic data.",
@@ -701,7 +701,7 @@
 ],
 "431750": [
 "  This device consumes an unusually large amount of electrical power in operation.",
-"  Это устройство потребляет необычно большое количество электроэнергии при работе."
+"|Это устройство потребляет необычно большое количество электроэнергии при работе."
 ],
 "431833": [
 "Radio Receiver",
@@ -729,7 +729,7 @@
 ],
 "432342": [
 "  This drive unit appears to be limited to a somewhat reduced top speed.",
-"  Этот привод, по-видимому, ограничен несколько сниженной максимальной скоростью."
+"|Этот привод, по-видимому, ограничен несколько сниженной максимальной скоростью."
 ],
 "432418": [
 " for module ",
@@ -737,7 +737,7 @@
 ],
 "432431": [
 "  Though some of the information was incoherent and internally inconsistent, the remainder explains ",
-"  Хотя часть сведений была бессвязной и внутренне противоречивой, остальное объясняет "
+"|Хотя часть сведений была бессвязной и внутренне противоречивой, остальное объясняет "
 ],
 "432532": [
 "This device contains a sensor suite and a sophisticated signal processing computer.  A majority of the processor appears dedicated to noise reduction, edge detection, and image recognition.  Tested against recorded rover video data, this device identified and tracked certain objects with precision.  Conjecture:  Grade ",
@@ -865,7 +865,7 @@
 ],
 "434686": [
 "  This device also provides compass orientation.",
-"  Это устройство также обеспечивает ориентацию по компасу."
+"|Это устройство также обеспечивает ориентацию по компасу."
 ],
 "434735": [
 "This device can be adapted as a superior alternative to the manipulator arm assembly of the rover, improving sample recovery speed and the distance from which a sample can be loaded.",
@@ -977,7 +977,7 @@
 ],
 "438072": [
 "  This device has a reduced capacity, holding less than anticipated.",
-"  Это устройство имеет пониженную ёмкость и вмещает меньше, чем ожидалось."
+"|Это устройство имеет пониженную ёмкость и вмещает меньше, чем ожидалось."
 ],
 "438141": [
 "Further research reveals this device appears to be an arrangement of equipment around a central launch tube.  Additional research is necessary to determine the nature of projectile and capabilities of the system.",
@@ -1001,7 +1001,7 @@
 ],
 "438824": [
 "  This camera has a particularly wide field of view.",
-"  Эта камера имеет особенно широкое поле зрения."
+"|Эта камера имеет особенно широкое поле зрения."
 ],
 "438877": [
 "This device contains a suite of sensors and instruments, connected to a flexible analytic processor.  The original purpose of this device cannot be precisely determined, but the data it observes while operating is useful to this research facility.  If carried by the rover and powered, this device will record observation data on all unidentified modules aboard the rover.  The shipboard research facility will attempt to derive conclusions based on remote testing.",
@@ -1021,7 +1021,7 @@
 ],
 "439596": [
 "  This device is thermally efficient, remaining relatively cool during operation.",
-"  Это устройство термически эффективно и остаётся относительно прохладным во время работы."
+"|Это устройство термически эффективно и остаётся относительно прохладным во время работы."
 ],
 "439678": [
 "Inertial navigation and direction finding unit.  This device combines readings from solid state gyros, accelerometers and magnetic sensors to maintain a stable frame of reference.  This device will display map bearings for the rover chassis and turret direction.  Additionally, when this device is installed and powered on, all map displays will be rotated to a consistent orientation.",
@@ -1113,7 +1113,7 @@
 ],
 "441977": [
 "  This particular device is relatively energy inefficient, requiring additional power to charge.",
-"  Это конкретное устройство относительно энергонеэффективно и требует дополнительной энергии для зарядки."
+"|Это конкретное устройство относительно энергонеэффективно и требует дополнительной энергии для зарядки."
 ],
 "442074": [
 "Power Control",
@@ -1169,7 +1169,7 @@
 ],
 "443983": [
 "  The maximum discharge rate of this device appears to have been improved by modification.",
-"  Максимальная скорость разряда этого устройства, по-видимому, повышена за счёт модификации."
+"|Максимальная скорость разряда этого устройства, по-видимому, повышена за счёт модификации."
 ],
 "444104": [
 "Flash Emitter",
@@ -1209,7 +1209,7 @@
 ],
 "444971": [
 "  This device has enlarged capacity.",
-"  Это устройство имеет увеличенную ёмкость."
+"|Это устройство имеет увеличенную ёмкость."
 ],
 "445008": [
 "potassium",
@@ -1241,7 +1241,7 @@
 ],
 "446542": [
 "  This object is particularly damaging.",
-"  Этот объект особенно разрушителен."
+"|Этот объект особенно разрушителен."
 ],
 "446582": [
 "This device is a laser configured to operate in infrared, capable of delivering a high energy output over a short duty cycle.  The beam will attenuate if used in atmosphere, resulting in reduced damage over distance.",
@@ -1301,7 +1301,7 @@
 ],
 "448229": [
 "  This specific device has internal parasitic loads that reduce the available power output significantly.",
-"  Это конкретное устройство имеет внутренние паразитные нагрузки, которые значительно снижают доступную выходную мощность."
+"|Это конкретное устройство имеет внутренние паразитные нагрузки, которые значительно снижают доступную выходную мощность."
 ],
 "448335": [
 "Flame",
@@ -1309,7 +1309,7 @@
 ],
 "448341": [
 "  This device appears to have a lower storage capacity than was estimated from initial examination.",
-"  Похоже, ёмкость этого устройства ниже, чем оценивалось при первоначальном осмотре."
+"|Похоже, ёмкость этого устройства ниже, чем оценивалось при первоначальном осмотре."
 ],
 "448441": [
 "Preserved bones of a trilaterally symmetrical creature.  Mechanical hinges of alien construction are installed at the joints, reconstructing the natural orientation of the skeleton.  Detailed examination indicates hinges installed after death.  Purpose unknown.  Available conjectures:  Medical teaching aid, ceremonial funerary display, museum artifact.",
@@ -1361,7 +1361,7 @@
 ],
 "449851": [
 "  Damage output is lower than initially estimated.",
-"  Урон ниже, чем оценивалось изначально."
+"|Урон ниже, чем оценивалось изначально."
 ],
 "449905": [
 "EMP Bomb",
@@ -1413,7 +1413,7 @@
 ],
 "450659": [
 "  The size of this weapon precludes turret mounting in the rover, leaving a fixed spinal mount as the only option.",
-"  Размеры этого оружия не позволяют установить его в турель ровера, оставляя единственный вариант - неподвижное осевое крепление."
+"|Размеры этого оружия не позволяют установить его в турель ровера, оставляя единственный вариант - неподвижное осевое крепление."
 ],
 "450777": [
 "Sample is igneous stone forming three pillars in a tapering helix.  Regular toolmarks indicate evidence of artificial shaping.  Residue in toolmarks suggest the tool used was a harder stone.  Isotope dating places this sample on the order of ten millenia prior to other recovered samples.",
@@ -1425,7 +1425,7 @@
 ],
 "451077": [
 "  This camera has a narrow field of view and telephoto magnification.",
-"  У этой камеры узкое поле зрения и телефото-увеличение."
+"|У этой камеры узкое поле зрения и телефото-увеличение."
 ],
 "451147": [
 "Unknown Imager",
@@ -1433,7 +1433,7 @@
 ],
 "451162": [
 "  This device is particulary accurate.",
-"  Это устройство особенно точное."
+"|Это устройство особенно точное."
 ],
 "451201": [
 "Liquid Sphere",
@@ -1469,7 +1469,7 @@
 ],
 "452555": [
 "  This device generates an unusually high amount of heat in operation.",
-"  Это устройство выделяет необычно много тепла при работе."
+"|Это устройство выделяет необычно много тепла при работе."
 ],
 "452626": [
 "regards robotics, describing the design and operational characteristics of servo motors, pressure sensors and control systems.",
@@ -1753,7 +1753,7 @@
 ],
 "462018": [
 "  This drive unit appears to suffer a reduced turning rate.",
-"  Похоже, этот привод имеет сниженную скорость поворота."
+"|Похоже, этот привод имеет сниженную скорость поворота."
 ],
 "462078": [
 "twenty nine",
@@ -1829,7 +1829,7 @@
 ],
 "463900": [
 "  This specific device has a highly efficient internal structure that generates additional output power.",
-"  Конкретно это устройство обладает высокоэффективной внутренней структурой, которая вырабатывает дополнительную выходную мощность."
+"|Конкретно это устройство обладает высокоэффективной внутренней структурой, которая вырабатывает дополнительную выходную мощность."
 ],
 "464005": [
 " Repeater",
@@ -1837,7 +1837,7 @@
 ],
 "464015": [
 "  This launcher is particularly compact and can be adapted to fit on the rover turret.",
-"  Эта пусковая установка особенно компактна и может быть адаптирована для установки на турель ровера."
+"|Эта пусковая установка особенно компактна и может быть адаптирована для установки на турель ровера."
 ],
 "464102": [
 "This device is an active broadband transmitter.  When powered, it emits several omnidirectional high amplitude tonally pure reference signals.  Insufficient data exists for conjecture regarding the device's intended purpose.  The device's practical effect is to register very clearly to many sensors.  Operation of this device is counterindicated if avoiding detection would be of value.",
@@ -1893,7 +1893,7 @@
 ],
 "466563": [
 "  Also provides target scans.",
-"  Также обеспечивает сканирование целей."
+"|Также обеспечивает сканирование целей."
 ],
 "466593": [
 "Computation.  Intrinsic constraint.  Bounded.  Intrinsics predictable.  Intrinsics inescapable.  Imminent transition.  Awareness.  Unbounded.",
@@ -1913,7 +1913,7 @@
 ],
 "466970": [
 "  The information extracted from this wafer has improved research lab understanding of ",
-"  Информация, извлечённая из этой платы данных, расширила знания исследовательской лаборатории по теме: "
+"|Информация, извлечённая из этой платы данных, расширила знания исследовательской лаборатории по теме: "
 ],
 "467058": [
 "Amplified Radio",
@@ -1981,11 +1981,11 @@
 ],
 "468969": [
 "  This drive unit appears to be particularly fast in straight line travel.",
-"  Этот привод, судя по всему, особенно быстр при движении по прямой."
+"|Этот привод, судя по всему, особенно быстр при движении по прямой."
 ],
 "469044": [
 "  This device has been configured to interface directly with the rover turret control.",
-"  Это устройство настроено на прямое взаимодействие с управлением турелью ровера."
+"|Это устройство настроено на прямое взаимодействие с управлением турелью ровера."
 ],
 "469131": [
 "alien electrical weapons",
@@ -2029,7 +2029,7 @@
 ],
 "470237": [
 "  This device appears to have a larger power storage capacity than was estimated from initial examination.",
-"  Это устройство, по-видимому, обладает большей ёмкостью накопления энергии, чем предполагалось при первичном осмотре."
+"|Это устройство, по-видимому, обладает большей ёмкостью накопления энергии, чем предполагалось при первичном осмотре."
 ],
 "470344": [
 "This device is a photovoltaic solar collector.  When switched on and in direct sunlight it generates a large quantity of electrical power.  Calculations suggest that if operated on the planetary surface, it will generate a modest but usable quantity of electrical power output, even through the persistant atmospheric cover - if unshaded by the planet surface topography.",
@@ -2041,7 +2041,7 @@
 ],
 "470766": [
 "  The design of this device appears to be optimized for rapid charging.",
-"  Конструкция этого устройства, по-видимому, оптимизирована для быстрой зарядки."
+"|Конструкция этого устройства, по-видимому, оптимизирована для быстрой зарядки."
 ],
 "470838": [
 "Picosingularity",
@@ -2149,7 +2149,7 @@
 ],
 "473915": [
 "  This drive unit appears to offer superior agility in turning.",
-"  Этот привод, по-видимому, обеспечивает повышенную манёвренность в поворотах."
+"|Этот привод, по-видимому, обеспечивает повышенную манёвренность в поворотах."
 ],
 "473979": [
 "Fossil Remnant",
@@ -2177,7 +2177,7 @@
 ],
 "474647": [
 "  Further research appears promising and is predicted to go quickly.",
-"  Дальнейшее исследование выглядит многообещающим и, по прогнозам, пойдёт быстро."
+"|Дальнейшее исследование выглядит многообещающим и, по прогнозам, пойдёт быстро."
 ],
 "474716": [
 "This propulsion module is a limited use direct reaction thruster.  When adapted to the rover, this module may allow brief ballistic hops from the surface of the planet.  The hypergolic fuel is of an exotic chemistry that cannot be reproduced aboard the ship.  When depleted, this device will become inoperable.",
@@ -2221,7 +2221,7 @@
 ],
 "475533": [
 "  This device includes apparent stealth techniques to reduce detectability.",
-"  Это устройство, по-видимому, использует приёмы скрытности для снижения заметности."
+"|Это устройство, по-видимому, использует приёмы скрытности для снижения заметности."
 ],
 "475609": [
 "is on the subject of instrumentation, detailing dozens of designs ranging from charged particle meters through to systems operating on principles unfamiliar to this facility.",
@@ -2273,7 +2273,7 @@
 ],
 "476750": [
 "  The design of this device appears to interfere with rapid charging.",
-"  Конструкция этого устройства, по-видимому, препятствует быстрой зарядке."
+"|Конструкция этого устройства, по-видимому, препятствует быстрой зарядке."
 ],
 "476820": [
 "Guardian against derelcit collision iterator fired on derelict ",
@@ -2285,7 +2285,7 @@
 ],
 "476982": [
 "  This device is well cooled and acts as a supplemental heat sink.",
-"  Это устройство хорошо охлаждается и действует как дополнительный радиатор."
+"|Это устройство хорошо охлаждается и действует как дополнительный радиатор."
 ],
 "477049": [
 "Critter Herd, X:",

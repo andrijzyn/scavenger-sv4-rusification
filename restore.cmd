@@ -32,10 +32,14 @@ set /p "GAME=ѕуть к игре: "
 :run_arg
 set "GAME=%GAME:"=%"
 "%PY%" "%~dp0patcher\restore.pyc" --game "%GAME%"
+if errorlevel 1 goto fail
+"%PY%" "%~dp0patcher\names.py" restore "%GAME%"
 goto check
 
 :run_cfg
 "%PY%" "%~dp0patcher\restore.pyc"
+if errorlevel 1 goto fail
+"%PY%" "%~dp0patcher\names.py" restore
 :check
 if errorlevel 1 goto fail
 echo(

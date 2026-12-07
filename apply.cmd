@@ -58,6 +58,8 @@ if errorlevel 1 goto fail
 :do_apply
 "%PY%" "%~dp0patcher\engine\build.pyc" apply --lang ru
 if errorlevel 1 goto fail
+"%PY%" "%~dp0patcher\names.py" install "%GAME%"
+if errorlevel 1 goto fail
 
 echo(
 echo ====================================================================

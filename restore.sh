@@ -60,6 +60,7 @@ echo "    $GAME"
 echo
 
 "$PY" "$ROOT/patcher/restore.pyc" "${ARGS[@]}" || fail
+"$PY" "$ROOT/patcher/names.py" restore "$GAME" || fail
 
 echo
 echo "  Готово. Оригинальные файлы восстановлены из .bak."
