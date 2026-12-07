@@ -83,6 +83,7 @@ if [ ! -f "$ROOT/patcher/data/compiled/ru/ui.json" ] && [ -f "$ROOT/locales/ru/u
 fi
 
 "$PY" "$ROOT/patcher/engine/build.pyc" apply --lang ru || fail
+"$PY" "$ROOT/patcher/exe_extra.py" "$GAME" || fail
 "$PY" "$ROOT/patcher/names.py" install "$GAME" || fail
 
 echo
